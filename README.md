@@ -9,6 +9,15 @@
 
 > 项目仅用于学习、研究与非商业展示，不是淘宝官方项目或企业内部生产系统。
 
+## English Overview
+
+CommerceLens is a portfolio-grade e-commerce behavior analytics and secure ChatBI project built from the public Taobao User Behavior dataset. It demonstrates data-quality validation, deterministic user-level sampling, MySQL aggregate modeling, FastAPI analytics APIs, Vue dashboards, and Qwen-powered text-to-SQL with layered SQL safeguards.
+
+- Live demo: [CommerceLens Dashboard](https://zcjxff.github.io/commercelens-demo/)
+- Dataset: 100.15M original events, with a reproducible 1% user-level development sample
+- ChatBI evaluation: 25 standard questions, 85% SQL execution success and result correctness in the first evaluation round
+- Note: the public demo is snapshot-based; it does not expose a database or call an LLM service.
+
 ## 在线演示
 
 - 演示地址：[CommerceLens Dashboard](https://zcjxff.github.io/commercelens-demo/)
@@ -185,6 +194,12 @@ npm run dev -- --host 127.0.0.1 --port 4173
 ```
 
 详细说明见：[标准问题集](evaluation/STANDARD_QUESTIONS.md)、[最新评估报告](evaluation/results/latest.md)、[开发文档](DEVELOPMENT.md)。
+
+## Roadmap
+
+后续迭代计划见：[ROADMAP.md](ROADMAP.md)。欢迎通过 [Issues](https://github.com/zcjxff/ChatBI_project/issues) 提交可复现的问题或改进建议。
+
+如果你希望快速了解项目的演示节奏、技术文章选题和发布文案，可查看：[项目展示素材包](docs/SHOWCASE_KIT.md)。
 
 ## 目录结构
 
