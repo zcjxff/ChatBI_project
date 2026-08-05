@@ -834,6 +834,59 @@ input:focus-visible {
   height: 270px;
 }
 
+.chat-result-table {
+  grid-column: 1 / -1;
+  min-width: 0;
+  border-top: 1px solid var(--line);
+}
+
+.chat-result-table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0 9px;
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+
+.chat-result-table-header span:first-child {
+  color: var(--text-primary);
+  font-weight: 650;
+}
+
+.chat-result-table-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+}
+
+.chat-result-table table {
+  width: 100%;
+  min-width: 360px;
+  border-collapse: collapse;
+  color: var(--text-primary);
+  font-size: 11px;
+}
+
+.chat-result-table th,
+.chat-result-table td {
+  padding: 9px 11px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.chat-result-table th {
+  background: var(--surface-muted);
+  color: var(--text-secondary);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.chat-result-table tr:last-child td {
+  border-bottom: 0;
+}
+
 .chat-assistant-drawer .ant-drawer-content-wrapper {
   max-width: 100vw;
   box-shadow: none;

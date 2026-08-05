@@ -41,9 +41,9 @@ CommerceLens is a portfolio-grade e-commerce behavior analytics and secure ChatB
 |---|---|
 | ![品类分析](design-audit/10-category-analysis.jpg) | ![用户分析](design-audit/11-user-analysis.jpg) |
 
-| 智能问数 |
+| 智能问数结果：结论、生成 SQL 与图表 |
 |---|
-| ![智能问数](design-audit/12-chatbi-drawer.jpg) |
+| ![智能问数结果](design-audit/12-chatbi-drawer-result.jpg) |
 
 ## 系统架构
 

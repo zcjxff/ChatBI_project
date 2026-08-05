@@ -145,5 +145,27 @@ onBeforeUnmount(() => {
       class="chat-result-chart"
       aria-label="智能问数结果图表"
     ></div>
+    <section v-if="result.columns.length && result.rows.length" class="chat-result-table">
+      <div class="chat-result-table-header">
+        <span>查询明细</span>
+        <span>{{ result.row_count }} 行结果</span>
+      </div>
+      <div class="chat-result-table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th v-for="column in result.columns" :key="column">{{ column }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr v-for="(row, rowIndex) in result.rows" :key="rowIndex">
+              <td v-for="(value, columnIndex) in row" :key="columnIndex">
+                {{ value ?? '-' }}
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
   </div>
 </template>
