@@ -1,0 +1,31 @@
+{
+  "name": "frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "build:online": "vue-tsc -b && WRANGLER_LOG_PATH=.wrangler/wrangler.log vite build --config vite.online.config.ts",
+    "build:pages": "vue-tsc -b && VITE_STATIC_DEMO=true vite build --base=/commercelens-demo/",
+    "preview": "vite preview",
+    "preview:online": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vite preview --config vite.online.config.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@heroicons/vue": "^2.2.0",
+    "ant-design-vue": "^4.2.6",
+    "echarts": "^6.1.0",
+    "vue": "^3.5.39"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.37.1",
+    "@types/node": "^24.13.2",
+    "@vitejs/plugin-vue": "^6.0.7",
+    "@vue/tsconfig": "^0.9.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1",
+    "vue-tsc": "^3.3.5",
+    "wrangler": "4.92.0"
+  }
+}
