@@ -23,7 +23,7 @@ CommerceLens is a portfolio-grade e-commerce behavior analytics and secure ChatB
 - 演示地址：[CommerceLens Dashboard](https://zcjxff.github.io/commercelens-demo/)
 - 说明：公开演示使用聚合快照和已评估的标准问数结果，不连接线上 MySQL 或大模型服务，因此不会暴露数据源或产生模型调用费用。
 
-![CommerceLens 分析总览](design-audit/09-overview-dashboard.jpg)
+![CommerceLens 看板演示](design-audit/commercelens-dashboard-demo.gif)
 
 ## 核心能力
 
